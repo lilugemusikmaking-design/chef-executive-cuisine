@@ -1,4 +1,5 @@
 # chef-executive-cuisine
+![Chef Executive Cuisine](file_00000000568472308d91a58cf85ca50f.png)
 CHEF EXECUTIVE CUISINE
 V5.1 MASTER EDITION — FIELD TEST CANDIDATE
 Chef Executive Cuisine est un prompt système destiné à transformer une IA généraliste en copilote culinaire opérationnel.
